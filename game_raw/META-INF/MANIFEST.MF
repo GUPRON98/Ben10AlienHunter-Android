@@ -1,0 +1,12 @@
+MIDlet-Name: Ben10 AH
+MIDlet-1: Ben10 AH,/i.png,Ben10_AlienHunterMIDlet
+MIDlet-Vendor: [ANDREW-LVIV] / Jump Games
+MIDlet-Version: 1.0.0
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0
+Created-By: Xpress
+MIDlet-Delete-Confirm: More free games on andrew-lviv.net
+MIDlet-Description: Visit andrew-lviv.net for more games!
+MIDlet-Info-URL: http://andrew-lviv.net
+MIDlet-Icon: /i.png
+Manifest-Version: 1.0

@@ -1,0 +1,9 @@
+build/
+dummy_out/
+*.png
+*.apk
+ben10.keystore
+classes.dex
+dummy.apk
+.DS_Store
+*.log
